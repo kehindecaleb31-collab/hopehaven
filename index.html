@@ -1,0 +1,1760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Chris Brown Hope Haven — A children's home where every child deserves love, hope and a brighter tomorrow.">
+<title>Chris Brown Hope Haven | Children's Home</title>
+
+<style>
+:root {
+  --blue: #174b78;
+  --light-blue: #eaf5ff;
+  --yellow: #ffce55;
+  --white: #ffffff;
+  --text: #26384b;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --green: #23835b;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background: #fff;
+  line-height: 1.7;
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+  color: var(--blue);
+}
+
+h1 {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 18px;
+}
+
+h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 16px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  width: 100%;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.container {
+  width: min(1150px, 92%);
+  margin: auto;
+}
+
+section {
+  padding: 85px 0;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 45px;
+}
+
+.section-heading p {
+  color: var(--muted);
+}
+
+.eyebrow {
+  display: inline-block;
+  color: var(--green);
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: .8rem;
+  margin-bottom: 12px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 23px;
+  border-radius: 30px;
+  border: 2px solid transparent;
+  font-weight: bold;
+  transition: .2s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background: var(--blue);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #103858;
+}
+
+.btn-yellow {
+  background: var(--yellow);
+  color: #26384b;
+}
+
+.btn-outline {
+  border-color: var(--blue);
+  color: var(--blue);
+  background: transparent;
+}
+
+.btn:focus-visible,
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #ffb000;
+  outline-offset: 3px;
+}
+
+/* Navigation */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(255,255,255,.97);
+  box-shadow: 0 2px 15px rgba(0,0,0,.07);
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 76px;
+  gap: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--blue);
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.logo-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--yellow);
+  font-size: 1.5rem;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: .88rem;
+  font-weight: bold;
+  color: #34475a;
+}
+
+.nav-links a:hover {
+  color: var(--green);
+}
+
+.nav-links .feed-link {
+  background: var(--yellow);
+  padding: 10px 16px;
+  border-radius: 25px;
+}
+
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: var(--light-blue);
+  color: var(--blue);
+  font-size: 1.6rem;
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+
+/* Hero */
+
+.hero {
+  background: linear-gradient(120deg, #eaf5ff 0%, #fff9e8 100%);
+  padding: 80px 0;
+  overflow: hidden;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.hero h1 span {
+  color: #d59a14;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  max-width: 600px;
+  margin: 25px 0;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero-image {
+  position: relative;
+  border-radius: 35px;
+  overflow: hidden;
+  min-height: 390px;
+}
+
+.hero-image img {
+  height: 100%;
+  min-height: 390px;
+  object-fit: cover;
+}
+
+.hero-note {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  background: white;
+  padding: 18px;
+  border-radius: 18px;
+  font-weight: bold;
+  color: var(--blue);
+}
+
+.hero-note span {
+  display: block;
+  font-size: .9rem;
+  color: var(--muted);
+  font-weight: normal;
+}
+
+/* Trust banner */
+
+.trust-banner {
+  background: var(--blue);
+  color: white;
+  padding: 22px 0;
+}
+
+.trust-grid {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+  text-align: center;
+}
+
+.trust-grid strong {
+  display: block;
+  color: var(--yellow);
+  font-size: 1.2rem;
+}
+
+/* Story */
+
+.story-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.story-image {
+  border-radius: 25px;
+  overflow: hidden;
+}
+
+.story-image img {
+  height: 430px;
+  object-fit: cover;
+}
+
+.story-points {
+  display: grid;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.story-point {
+  background: var(--light-blue);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.story-point strong {
+  display: block;
+  color: var(--blue);
+}
+
+/* Wishlist */
+
+.wishlist {
+  background: #f6faff;
+}
+
+.category-filter {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 35px;
+}
+
+.filter-btn {
+  border: 1px solid var(--border);
+  background: white;
+  color: var(--blue);
+  padding: 10px 17px;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+.filter-btn.active {
+  background: var(--blue);
+  color: white;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  transition: .2s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(23,75,120,.1);
+}
+
+.product-card img {
+  height: 210px;
+  object-fit: cover;
+  background: var(--light-blue);
+}
+
+.product-content {
+  padding: 22px;
+}
+
+.product-content h3 {
+  margin-bottom: 8px;
+}
+
+.product-category {
+  font-size: .78rem;
+  color: var(--green);
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.product-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 18px 0;
+  padding: 15px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.product-details small {
+  display: block;
+  color: var(--muted);
+}
+
+.product-details strong {
+  color: var(--blue);
+}
+
+.status {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: .8rem;
+  font-weight: bold;
+  background: #fff2cc;
+  color: #855900;
+}
+
+.status.fulfilled {
+  background: #dff5e9;
+  color: #176640;
+}
+
+.product-card .btn {
+  width: 100%;
+}
+
+.product-card .btn:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.wishlist-note {
+  margin-top: 30px;
+  padding: 20px;
+  background: white;
+  border-left: 4px solid var(--yellow);
+  border-radius: 10px;
+}
+
+/* Urgent needs */
+
+.urgent {
+  background: #fff9e8;
+}
+
+.urgent-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.urgent-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  border: 1px solid #f3e7c6;
+}
+
+.urgent-card .icon {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.urgent-card .btn {
+  margin-top: 12px;
+}
+
+/* Programs */
+
+.program-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.program-card {
+  border-radius: 20px;
+  overflow: hidden;
+  background: white;
+  border: 1px solid var(--border);
+}
+
+.program-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.program-content {
+  padding: 25px;
+}
+
+/* Progress */
+
+.progress {
+  background: var(--light-blue);
+}
+
+.progress-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.progress-card {
+  background: white;
+  padding: 28px;
+  border-radius: 18px;
+}
+
+.progress-card .date {
+  color: var(--green);
+  font-weight: bold;
+  font-size: .85rem;
+}
+
+/* Transparency */
+
+.transparency-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.document-list {
+  display: grid;
+  gap: 12px;
+}
+
+.document-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  align-items: center;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.document-item span {
+  font-size: 1.4rem;
+}
+
+/* Contact */
+
+.contact {
+  background: #f6faff;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+}
+
+.contact-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  border: 1px solid var(--border);
+}
+
+.contact-list {
+  display: grid;
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.contact-item {
+  display: flex;
+  gap: 15px;
+}
+
+.contact-item .icon {
+  font-size: 1.5rem;
+}
+
+.contact-item strong {
+  display: block;
+  color: var(--blue);
+}
+
+.donation-notice {
+  margin-top: 25px;
+  background: #fff5d8;
+  border: 1px solid #f1d994;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* Footer */
+
+footer {
+  background: #123552;
+  color: #eaf5ff;
+  padding: 55px 0 25px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 35px;
+}
+
+footer h3 {
+  color: var(--yellow);
+}
+
+footer a:hover {
+  color: var(--yellow);
+}
+
+.footer-links {
+  display: grid;
+  gap: 8px;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,.15);
+  padding-top: 20px;
+  font-size: .85rem;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.draft-notice {
+  background: #fff5d8;
+  color: #674c12;
+  padding: 12px 18px;
+  text-align: center;
+  font-size: .85rem;
+}
+
+/* Wishlist modal */
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(15,35,55,.75);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.modal.open {
+  display: flex;
+}
+
+.modal-box {
+  background: white;
+  width: min(500px, 100%);
+  border-radius: 20px;
+  padding: 30px;
+  position: relative;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modal-close {
+  position: absolute;
+  right: 18px;
+  top: 12px;
+  border: 0;
+  background: transparent;
+  font-size: 1.8rem;
+}
+
+.modal-box label {
+  display: block;
+  font-weight: bold;
+  margin: 15px 0 6px;
+}
+
+.modal-box input,
+.modal-box select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.modal-total {
+  margin: 20px 0;
+  padding: 15px;
+  background: var(--light-blue);
+  border-radius: 10px;
+  font-weight: bold;
+  color: var(--blue);
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+  .nav-links {
+    gap: 10px;
+  }
+
+  .nav-links a {
+    font-size: .8rem;
+  }
+
+  .product-grid,
+  .program-grid,
+  .urgent-grid,
+  .progress-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    background: white;
+    padding: 25px;
+    box-shadow: 0 10px 20px rgba(0,0,0,.1);
+    flex-direction: column;
+    align-items: stretch;
+    max-height: 80vh;
+    overflow-y: auto;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 10px;
+    font-size: 1rem;
+  }
+
+  .hero-grid,
+  .story-grid,
+  .transparency-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 55px 0;
+  }
+
+  .hero-image,
+  .hero-image img {
+    min-height: 300px;
+  }
+
+  section {
+    padding: 60px 0;
+  }
+
+  .product-grid,
+  .program-grid,
+  .urgent-grid,
+  .progress-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .story-image img {
+    height: 300px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="draft-notice">
+  Website preview — confirm organizational details, permissions and donation arrangements before accepting contributions.
+</div>
+
+<header>
+  <nav class="navbar container">
+    <a href="#home" class="logo">
+      <span class="logo-icon">💛</span>
+      <span>Chris Brown<br>Hope Haven</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+      ☰
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#story">Our Story</a></li>
+      <li><a href="#wishlist">Wishlist</a></li>
+      <li><a href="#urgent">Urgent Needs</a></li>
+      <li><a href="#feed">Feed a Kid</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#birthday">Birthday Gifts</a></li>
+      <li><a href="#progress">Our Progress</a></li>
+      <li><a href="#transparency">Transparency</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#feed" class="feed-link">Support a Child</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">A place to belong</span>
+
+      <h1>Chris Brown <span>Hope Haven</span></h1>
+
+      <p>
+        Where every child deserves love, hope and a brighter tomorrow.
+      </p>
+
+      <p>
+        Every child deserves a safe place to grow, learn, dream and discover
+        their full potential. Together, we can help make that possible.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#wishlist" class="btn btn-primary">Explore the Wishlist</a>
+        <a href="#feed" class="btn btn-yellow">Feed a Kid 💛</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img
+        src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1000&q=85"
+        alt="Children smiling together"
+      >
+      <div class="hero-note">
+        Every little act of kindness matters.
+        <span>Building brighter futures, one child at a time.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="trust-banner">
+  <div class="container trust-grid">
+    <div><strong>Love</strong>Every child matters</div>
+    <div><strong>Hope</strong>Every dream counts</div>
+    <div><strong>Care</strong>Every act makes a difference</div>
+  </div>
+</div>
+
+<!-- OUR STORY -->
+
+<section id="story">
+  <div class="container story-grid">
+    <div class="story-image">
+      <img
+        src="https://images.unsplash.com/photo-1476231682828-37e571bc172f?auto=format&fit=crop&w=1000&q=85"
+        alt="A peaceful green environment"
+        loading="lazy"
+      >
+    </div>
+
+    <div>
+      <span class="eyebrow">Our story</span>
+      <h2>A home filled with hope</h2>
+
+      <p>
+        Chris Brown Hope Haven is being developed around a simple belief:
+        every child deserves love, protection, encouragement and the
+        opportunity to build a brighter future.
+      </p>
+
+      <p>
+        Our vision is to create a welcoming environment where children
+        can feel safe, enjoy childhood, receive an education and develop
+        the confidence to pursue their dreams.
+      </p>
+
+      <div class="story-points">
+        <div class="story-point">
+          <strong>Our Mission</strong>
+          To support children's well-being, education and personal growth.
+        </div>
+
+        <div class="story-point">
+          <strong>Our Vision</strong>
+          A future where every child has the opportunity to thrive.
+        </div>
+
+        <div class="story-point">
+          <strong>Our Values</strong>
+          Compassion, dignity, accountability and respect.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WISHLIST -->
+
+<section class="wishlist" id="wishlist">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">Children's wishlist</span>
+      <h2>Little things. Big smiles.</h2>
+      <p>
+        Explore items that can support children's education, comfort,
+        creativity and everyday needs.
+      </p>
+    </div>
+
+    <div class="category-filter" id="categoryFilter">
+      <button class="filter-btn active" data-category="all">All Items</button>
+      <button class="filter-btn" data-category="education">Education</button>
+      <button class="filter-btn" data-category="clothing">Clothing</button>
+      <button class="filter-btn" data-category="toys">Toys & Play</button>
+      <button class="filter-btn" data-category="books">Books</button>
+      <button class="filter-btn" data-category="hygiene">Hygiene</button>
+      <button class="filter-btn" data-category="bedroom">Bedroom</button>
+      <button class="filter-btn" data-category="sports">Sports</button>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+
+    <div class="wishlist-note">
+      <strong>Wishlist information:</strong>
+      Prices are estimates for planning purposes. Quantities and fulfillment
+      statuses must be confirmed by the organization before publication.
+    </div>
+  </div>
+</section>
+
+<!-- URGENT NEEDS -->
+
+<section class="urgent" id="urgent">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">Urgently needed</span>
+      <h2>Help meet essential needs</h2>
+      <p>
+        These are examples of essential supplies that a children's home
+        may need to provide a safe and comfortable environment.
+      </p>
+    </div>
+
+    <div class="urgent-grid">
+      <article class="urgent-card">
+        <div class="icon">🥗</div>
+        <h3>Nutritious Food</h3>
+        <p>
+          Healthy meals, clean drinking water and nutritious snacks
+          help children grow and thrive.
+        </p>
+        <a href="#feed" class="btn btn-primary">Feed a Kid</a>
+      </article>
+
+      <article class="urgent-card">
+        <div class="icon">🛏️</div>
+        <h3>Safe Sleeping Spaces</h3>
+        <p>
+          Comfortable beds, clean bedding, pillows and mosquito nets
+          help children rest safely.
+        </p>
+        <a href="#wishlist" class="btn btn-primary">View Wishlist</a>
+      </article>
+
+      <article class="urgent-card">
+        <div class="icon">🎒</div>
+        <h3>School Essentials</h3>
+        <p>
+          School bags, uniforms, books and learning materials help
+          children prepare for school.
+        </p>
+        <a href="#education" class="btn btn-primary">Education Support</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FEED A KID -->
+
+<section id="feed">
+  <div class="container story-grid">
+    <div>
+      <span class="eyebrow">Feed a Kid</span>
+      <h2>A meal can make a difference</h2>
+
+      <p>
+        Nutritious food is an essential part of every child's health,
+        development and well-being.
+      </p>
+
+      <p>
+        This section can provide information about meal programs,
+        food supplies and the arrangements used to support children's
+        nutritional needs.
+      </p>
+
+      <a href="#contact" class="btn btn-primary">Contact the Organization</a>
+    </div>
+
+    <div class="story-image">
+      <img
+        src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85"
+        alt="A colorful nutritious meal"
+        loading="lazy"
+      >
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+
+<section class="wishlist" id="education">
+  <div class="container story-grid">
+    <div class="story-image">
+      <img
+        src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1000&q=85"
+        alt="Children learning in a classroom"
+        loading="lazy"
+      >
+    </div>
+
+    <div>
+      <span class="eyebrow">Education sponsorship</span>
+      <h2>Give a child the gift of learning</h2>
+
+      <p>
+        Education opens doors to new opportunities. School fees,
+        books, uniforms and learning materials can help children
+        attend school and pursue their ambitions.
+      </p>
+
+      <div class="story-points">
+        <div class="story-point">
+          <strong>School Fees</strong>
+          Support educational expenses and school attendance.
+        </div>
+
+        <div class="story-point">
+          <strong>Books & Supplies</strong>
+          Help children access the tools they need to learn.
+        </div>
+
+        <div class="story-point">
+          <strong>Uniforms & Shoes</strong>
+          Help children feel prepared and comfortable at school.
+        </div>
+      </div>
+
+      <a href="#contact" class="btn btn-primary" style="margin-top:20px">
+        Education Information
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- BIRTHDAY GIFTS -->
+
+<section id="birthday">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">Birthday gifts</span>
+      <h2>Make a birthday memorable</h2>
+      <p>
+        Every child deserves to feel special on their birthday.
+        Thoughtful gifts can create moments of joy and belonging.
+      </p>
+    </div>
+
+    <div class="program-grid">
+      <article class="program-card">
+        <img
+          src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=800&q=85"
+          alt="Birthday decorations"
+          loading="lazy"
+        >
+        <div class="program-content">
+          <h3>Birthday Celebrations</h3>
+          <p>
+            Decorations, birthday cards and small celebrations
+            to make children feel appreciated.
+          </p>
+        </div>
+      </article>
+
+      <article class="program-card">
+        <img
+          src="https://images.unsplash.com/photo-1558060370-d644479cb6f7?auto=format&fit=crop&w=800&q=85"
+          alt="Colorful building blocks"
+          loading="lazy"
+        >
+        <div class="program-content">
+          <h3>Toys & Games</h3>
+          <p>
+            Age-appropriate toys, puzzles and games that encourage
+            imagination and fun.
+          </p>
+        </div>
+      </article>
+
+      <article class="program-card">
+        <img
+          src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=800&q=85"
+          alt="Wrapped gifts"
+          loading="lazy"
+        >
+        <div class="program-content">
+          <h3>Special Gifts</h3>
+          <p>
+            Books, art supplies, clothing and thoughtful gifts
+            for birthdays and special occasions.
+          </p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRESS -->
+
+<section class="progress" id="progress">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">Our progress</span>
+      <h2>Every step matters</h2>
+      <p>
+        This section is designed to share verified updates about
+        completed projects and the impact of support received.
+      </p>
+    </div>
+
+    <div class="progress-grid">
+      <article class="progress-card">
+        <div class="date">Progress Update</div>
+        <h3>Education</h3>
+        <p>
+          Share confirmed updates about school supplies,
+          educational support and learning opportunities.
+        </p>
+      </article>
+
+      <article class="progress-card">
+        <div class="date">Progress Update</div>
+        <h3>Children's Well-being</h3>
+        <p>
+          Share appropriate updates about improvements in
+          children's comfort, care and daily activities.
+        </p>
+      </article>
+
+      <article class="progress-card">
+        <div class="date">Progress Update</div>
+        <h3>Community Support</h3>
+        <p>
+          Share verified project milestones and the results
+          of community involvement.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSPARENCY -->
+
+<section id="transparency">
+  <div class="container transparency-grid">
+    <div>
+      <span class="eyebrow">Transparency & reports</span>
+      <h2>Trust through accountability</h2>
+
+      <p>
+        Clear records and responsible reporting help people understand
+        how an organization operates and how resources are managed.
+      </p>
+
+      <p>
+        This section can provide access to verified registration
+        documents, financial reports, receipts and project updates.
+      </p>
+
+      <p>
+        Documents should be published only after they have been
+        reviewed and approved for public sharing.
+      </p>
+    </div>
+
+    <div class="document-list">
+      <div class="document-item">
+        <div>
+          <strong>Registration Documents</strong>
+          <p>Verified organizational records</p>
+        </div>
+        <span>📄</span>
+      </div>
+
+      <div class="document-item">
+        <div>
+          <strong>Financial Reports</strong>
+          <p>Approved financial summaries</p>
+        </div>
+        <span>📊</span>
+      </div>
+
+      <div class="document-item">
+        <div>
+          <strong>Donation Receipts</strong>
+          <p>Records available for authorized review</p>
+        </div>
+        <span>🧾</span>
+      </div>
+
+      <div class="document-item">
+        <div>
+          <strong>Project Reports</strong>
+          <p>Verified progress and outcomes</p>
+        </div>
+        <span>📋</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">Contact us</span>
+      <h2>Let's connect</h2>
+      <p>
+        For general questions, organizational information
+        and enquiries about children's well-being.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Contact Information</h3>
+
+        <div class="contact-list">
+          <div class="contact-item">
+            <div class="icon">✉️</div>
+            <div>
+              <strong>Email</strong>
+              <p>[OFFICIAL EMAIL]</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="icon">💬</div>
+            <div>
+              <strong>Telegram</strong>
+              <p>[TELEGRAM LINK]</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="icon">📱</div>
+            <div>
+              <strong>WhatsApp</strong>
+              <p>[VERIFIED WHATSAPP NUMBER]</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="icon">📍</div>
+            <div>
+              <strong>Location</strong>
+              <p>[VERIFIED ORGANIZATIONAL ADDRESS]</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <h3>Get in Touch</h3>
+
+        <p>
+          Use this space for general enquiries, questions about
+          the organization and requests for information.
+        </p>
+
+        <div class="donation-notice">
+          <strong>Important Notice</strong>
+          <p>
+            Before making any contribution, independently verify
+            the organization and its official payment arrangements.
+            Use only payment channels confirmed through its
+            verified official contact information.
+          </p>
+        </div>
+
+        <p style="margin-top:20px">
+          Children's safety and privacy are important. Personal
+          information, photographs and individual stories should
+          be shared only with appropriate consent.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>Chris Brown Hope Haven</h3>
+        <p>
+          Where every child deserves love, hope and a brighter tomorrow.
+        </p>
+        <p>
+          A children's home website preview focused on care,
+          education and the well-being of children.
+        </p>
+      </div>
+
+      <div>
+        <h3>Explore</h3>
+        <div class="footer-links">
+          <a href="#story">Our Story</a>
+          <a href="#wishlist">Children's Wishlist</a>
+          <a href="#education">Education</a>
+          <a href="#progress">Our Progress</a>
+          <a href="#transparency">Transparency</a>
+        </div>
+      </div>
+
+      <div>
+        <h3>Organization Details</h3>
+        <div class="footer-links">
+          <span>Founder: [VERIFIED FOUNDER NAME]</span>
+          <span>Registration: [VERIFIED REGISTRATION NUMBER]</span>
+          <span>Address: [VERIFIED ADDRESS]</span>
+          <span>Status: Newly opened</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Chris Brown Hope Haven</span>
+      <span>Made with care for every child 💛</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ITEM DETAILS MODAL -->
+
+<div class="modal" id="itemModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="Close dialog">×</button>
+
+    <span class="eyebrow">Wishlist item</span>
+    <h2 id="modalTitle">Item details</h2>
+
+    <p id="modalDescription"></p>
+
+    <div class="modal-total" id="modalTotal"></div>
+
+    <label for="itemQuantity">Quantity</label>
+    <input type="number" id="itemQuantity" min="1" value="1">
+
+    <label for="itemChoice">How would you like to support this item?</label>
+    <select id="itemChoice">
+      <option value="buy">Purchase the item</option>
+      <option value="contribute">Contribute toward the item</option>
+    </select>
+
+    <p style="margin-top:20px;font-size:.9rem;color:#64748b">
+      This is a planning preview. Confirm the organization's
+      arrangements and item availability before proceeding.
+    </p>
+
+    <button class="btn btn-primary" id="modalConfirm" style="width:100%">
+      Confirm Selection
+    </button>
+  </div>
+</div>
+
+<script>
+/* Navigation */
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+  const isOpen = navLinks.classList.toggle("open");
+  menuToggle.setAttribute("aria-expanded", isOpen);
+  menuToggle.setAttribute(
+    "aria-label",
+    isOpen ? "Close navigation" : "Open navigation"
+  );
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded", "false");
+  });
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+/* Wishlist data */
+
+const products = [
+  {
+    id: 1,
+    name: "School Bag",
+    category: "education",
+    categoryName: "Education & School Supplies",
+    price: 25,
+    quantity: 15,
+    status: "Needed",
+    image: "photo-1553062407-98eeb64c6a62",
+    description: "A durable school bag for everyday learning."
+  },
+  {
+    id: 2,
+    name: "Notebooks & Textbooks",
+    category: "education",
+    categoryName: "Education & School Supplies",
+    price: 18,
+    quantity: 30,
+    status: "Needed",
+    image: "photo-1455390582262-044cdead277a",
+    description: "Learning materials for school and homework."
+  },
+  {
+    id: 3,
+    name: "School Uniform",
+    category: "clothing",
+    categoryName: "Clothing & Shoes",
+    price: 30,
+    quantity: 12,
+    status: "Needed",
+    image: "photo-1503342217505-b0a15ec3261c",
+    description: "Comfortable school clothing for growing children."
+  },
+  {
+    id: 4,
+    name: "Shoes & Socks",
+    category: "clothing",
+    categoryName: "Clothing & Shoes",
+    price: 22,
+    quantity: 20,
+    status: "Needed",
+    image: "photo-1542291026-7eec264c27ff",
+    description: "Everyday footwear and comfortable socks."
+  },
+  {
+    id: 5,
+    name: "Teddy Bear",
+    category: "toys",
+    categoryName: "Toys & Play",
+    price: 15,
+    quantity: 10,
+    status: "Needed",
+    image: "photo-1559454403-b8fb88521f11",
+    description: "A soft toy for comfort, play and companionship."
+  },
+  {
+    id: 6,
+    name: "Building Blocks",
+    category: "toys",
+    categoryName: "Toys & Play",
+    price: 20,
+    quantity: 8,
+    status: "Needed",
+    image: "photo-1587654780291-39c9404d746b",
+    description: "Creative building toys for imagination and learning."
+  },
+  {
+    id: 7,
+    name: "Storybooks",
+    category: "books",
+    categoryName: "Books & Creativity",
+    price: 12,
+    quantity: 25,
+    status: "Needed",
+    image: "photo-1512820790803-83ca734da794",
+    description: "Age-appropriate books for reading and imagination."
+  },
+  {
+    id: 8,
+    name: "Art & Coloring Set",
+    category: "books",
+    categoryName: "Books & Creativity",
+    price: 14,
+    quantity: 12,
+    status: "Needed",
+    image: "photo-1513364776144-60967b0f800f",
+    description: "Creative materials for drawing, coloring and art."
+  },
+  {
+    id: 9,
+    name: "Hygiene Kit",
+    category: "hygiene",
+    categoryName: "Hygiene & Personal Care",
+    price: 16,
+    quantity: 25,
+    status: "Needed",
+    image: "photo-1608248543803-ba4f8c70ae0b",
+    description: "Essential personal care and hygiene products."
+  },
+  {
+    id: 10,
+    name: "Towels",
+    category: "hygiene",
+    categoryName: "Hygiene & Personal Care",
+    price: 10,
+    quantity: 20,
+    status: "Needed",
+    image: "photo-1600369671236-e74521d4b6ad",
+    description: "Soft towels for everyday personal care."
+  },
+  {
+    id: 11,
+    name: "Bedsheets",
+    category: "bedroom",
+    categoryName: "Bedroom & Comfort",
+    price: 28,
+    quantity: 12,
+    status: "Needed",
+    image: "photo-1631049307264-da0ec9d70304",
+    description: "Comfortable bedding for a restful night's sleep."
+  },
+  {
+    id: 12,
+    name: "Blankets",
+    category: "bedroom",
+    categoryName: "Bedroom & Comfort",
+    price: 24,
+    quantity: 12,
+    status: "Needed",
+    image: "photo-1600369671236-e74521d4b6ad",
+    description: "Warm and comfortable blankets for sleeping spaces."
+  },
+  {
+    id: 13,
+    name: "Football",
+    category: "sports",
+    categoryName: "Sports & Outdoor",
+    price: 18,
+    quantity: 8,
+    status: "Needed",
+    image: "photo-1574629810360-7efbbe195018",
+    description: "A football for exercise, teamwork and outdoor play."
+  },
+  {
+    id: 14,
+    name: "Skipping Rope",
+    category: "sports",
+    categoryName: "Sports & Outdoor",
+    price: 8,
+    quantity: 15,
+    status: "Needed",
+    image: "photo-1517836357463-d25dfeac3438",
+    description: "A simple tool for active play and fitness."
+  }
+];
+
+const productGrid = document.getElementById("productGrid");
+const categoryFilter = document.getElementById("categoryFilter");
+
+let selectedProduct = null;
+
+function imageUrl(id) {
+  return `https://images.unsplash.com/${id}?auto=format&fit=crop&w=700&q=80`;
+}
+
+function renderProducts(category = "all") {
+  const filtered = category === "all"
+    ? products
+    : products.filter(product => product.category === category);
+
+  productGrid.innerHTML = filtered.map(product => `
+    <article class="product-card">
+      <img
+        src="${imageUrl(product.image)}"
+        alt="${product.name}"
+        loading="lazy"
+      >
+
+      <div class="product-content">
+        <div class="product-category">${product.categoryName}</div>
+
+        <h3>${product.name}</h3>
+
+        <p>${product.description}</p>
+
+        <div class="product-details">
+          <div>
+            <small>Estimated price</small>
+            <strong>$${product.price} USD</strong>
+          </div>
+
+          <div>
+            <small>Quantity needed</small>
+            <strong>${product.quantity}</strong>
+          </div>
+        </div>
+
+        <span class="status ${product.status === "Fulfilled" ? "fulfilled" : ""}">
+          ${product.status}
+        </span>
+
+        <button
+          class="btn btn-primary"
+          style="margin-top:15px"
+          onclick="openItem(${product.id})"
+          ${product.status === "Fulfilled" ? "disabled" : ""}
+        >
+          ${product.status === "Fulfilled" ? "Fulfilled" : "Give This Item"}
+        </button>
+      </div>
+    </article>
+  `).join("");
+}
+
+categoryFilter.querySelectorAll("button").forEach(button => {
+  button.addEventListener("click", () => {
+    categoryFilter.querySelectorAll("button").forEach(item => {
+      item.classList.remove("active");
+    });
+
+    button.classList.add("active");
+    renderProducts(button.dataset.category);
+  });
+});
+
+/* Wishlist item selection */
+
+const itemModal = document.getElementById("itemModal");
+const itemQuantity = document.getElementById("itemQuantity");
+const itemChoice = document.getElementById("itemChoice");
+const modalTotal = document.getElementById("modalTotal");
+
+function openItem(id) {
+  selectedProduct = products.find(product => product.id === id);
+
+  if (!selectedProduct) return;
+
+  document.getElementById("modalTitle").textContent = selectedProduct.name;
+
+  document.getElementById("modalDescription").textContent =
+    selectedProduct.description;
+
+  itemQuantity.max = selectedProduct.quantity;
+  itemQuantity.value = 1;
+
+  updateModalTotal();
+
+  itemModal.classList.add("open");
+}
+
+function updateModalTotal() {
+  if (!selectedProduct) return;
+
+  let quantity = Number(itemQuantity.value) || 1;
+
+  quantity = Math.max(
+    1,
+    Math.min(quantity, selectedProduct.quantity)
+  );
+
+  itemQuantity.value = quantity;
+
+  modalTotal.textContent =
+    `Estimated total: $${quantity * selectedProduct.price} USD`;
+}
+
+itemQuantity.addEventListener("input", updateModalTotal);
+
+document.getElementById("modalClose").addEventListener("click", () => {
+  itemModal.classList.remove("open");
+});
+
+itemModal.addEventListener("click", event => {
+  if (event.target === itemModal) {
+    itemModal.classList.remove("open");
+  }
+});
+
+document.getElementById("modalConfirm").addEventListener("click", () => {
+  if (!selectedProduct) return;
+
+  const quantity = Number(itemQuantity.value);
+  const total = quantity * selectedProduct.price;
+  const choice = itemChoice.value === "buy"
+    ? "Purchase"
+    : "Contribute toward";
+
+  alert(
+    `${choice}: ${selectedProduct.name}\n` +
+    `Quantity: ${quantity}\n` +
+    `Estimated total: $${total} USD\n\n` +
+    `This is a selection preview only. ` +
+    `Confirm availability and official arrangements before proceeding.`
+  );
+
+  itemModal.classList.remove("open");
+});
+
+/* Initial render */
+
+renderProducts();
+</script>
+
+</body>
+</html>
